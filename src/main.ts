@@ -525,6 +525,7 @@ function handleStatusChange(event: Event): void {
   if (!ticket) return
 
   ticket.status = target.value as TicketStatus
+  localStorage.setItem('support-tickets', JSON.stringify(tickets))
 
   updateStatistics()
   displayTickets()
