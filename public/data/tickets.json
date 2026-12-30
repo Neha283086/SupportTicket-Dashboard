@@ -1,0 +1,92 @@
+[
+  {
+    "id": 101,
+    "customer": "Aarav Sharma",
+    "email": "aarav@gmail.com",
+    "issue": "Unable to login to account",
+    "category": "Account",
+    "urgency": "High",
+    "status": "Open"
+  },
+  {
+    "id": 102,
+    "customer": "Priya Patil",
+    "email": "priya@gmail.com",
+    "issue": "Payment transaction failed",
+    "category": "Payment",
+    "urgency": "High",
+    "status": "In Progress"
+  },
+  {
+    "id": 103,
+    "customer": "Rohan Deshmukh",
+    "email": "rohan@gmail.com",
+    "issue": "Password reset request",
+    "category": "Account",
+    "urgency": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 104,
+    "customer": "Sneha Kulkarni",
+    "email": "sneha@gmail.com",
+    "issue": "Website loading slowly",
+    "category": "Technical",
+    "urgency": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 105,
+    "customer": "Amit Joshi",
+    "email": "amit@gmail.com",
+    "issue": "Refund not received",
+    "category": "Payment",
+    "urgency": "High",
+    "status": "In Progress"
+  },
+  {
+    "id": 106,
+    "customer": "Kavya More",
+    "email": "kavya@gmail.com",
+    "issue": "Update profile details",
+    "category": "Account",
+    "urgency": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": 107,
+    "customer": "Rahul Pawar",
+    "email": "rahul@gmail.com",
+    "issue": "Mobile application crashing",
+    "category": "Technical",
+    "urgency": "High",
+    "status": "Open"
+  },
+  {
+    "id": 108,
+    "customer": "Isha Shah",
+    "email": "isha@gmail.com",
+    "issue": "Incorrect billing amount",
+    "category": "Payment",
+    "urgency": "Medium",
+    "status": "Open"
+  },
+  {
+    "id": 109,
+    "customer": "Vikram Singh",
+    "email": "vikram@gmail.com",
+    "issue": "Email notification missing",
+    "category": "Technical",
+    "urgency": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": 110,
+    "customer": "Ananya Rao",
+    "email": "ananya@gmail.com",
+    "issue": "Account temporarily locked",
+    "category": "Account",
+    "urgency": "High",
+    "status": "In Progress"
+  }
+]
